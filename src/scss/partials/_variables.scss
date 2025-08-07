@@ -1,9 +1,9 @@
 :root {
   --white: #ffffff;
   --black: #000000;
-  --first-color: #7a0000;
+  --first-color: #cf0e48;
   --second-color: #007d00;
-  --third-color: #000082;
+  --third-color: #0ff;
 }
 
 // main colors
@@ -12,9 +12,9 @@ $main-second-color: var(--second-color);
 $main-third-color: var(--third-color);
 
 // colors
-$title-color: var(--black);
-$text-color: var(--black);
-$link-color: var(--black);
+$title-color: var(--white);
+$text-color: var(--white);
+$link-color: var(--white);
 $link-hover-color: var(--third-color);
 $input-placeholder-color: #aaa;
 
@@ -40,4 +40,26 @@ $transition-base: all .35s ease-in-out 0s;
 
 //Bootstrap var
 $enable-shadows: true;
-$body-color: var(--black);
+$body-color: var(--white);
+$danger: #cf0e48;
+$info: #0ff;
+$grid-gutter-width: 40px;
+
+$grid-breakpoints: (
+        xs: 0,
+        sm: 640px,
+        md: 768px,
+        lg: 991px,
+        xl: 1200px,
+        xxl: 1440px,
+);
+
+$container-max-widths: ();
+
+$firstIteration: true;
+@each $breakpoint, $value in $grid-breakpoints {
+  @if not $firstIteration {
+    $container-max-widths: map-merge($container-max-widths, ($breakpoint: $value - $grid-gutter-width));
+  }
+  $firstIteration: false;
+}

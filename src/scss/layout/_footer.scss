@@ -5,6 +5,55 @@ footer.footer {
   order: 3;
   -webkit-order: 3;
   position: relative;
+  padding: 50px 0 20px;
+  background: #101317;
 }
 
-.copyright {}
+.footer {
+  &-nav {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 0 0 30px;
+
+    &__link {
+
+    }
+  }
+
+  &-payments {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-content: center;
+    align-items: center;
+    gap: 20px;
+    border-top: 2px solid var(--third-color);
+    border-bottom: 2px solid var(--first-color);
+    padding: 25px 0;
+
+    &__pic {
+      img {
+        height: 30px;
+      }
+    }
+  }
+}
+
+.copyright {
+  margin: 50px 0 0;
+  font-size: 14px;
+  text-align: center;
+}
+
+@include media-breakpoint-up(md) {
+  .footer {
+    &-payments {
+      justify-content: center;
+      gap: 50px;
+    }
+  }
+}

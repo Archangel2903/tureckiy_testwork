@@ -12,76 +12,94 @@
     <!-- HEADER -->
     <header class="header">
         <div class="container">
-            <h1>Header Title</h1>
+            <div class="header-top">
+                <a href="/" class="header-top__logo">
+                    <img src="<%= require('./img/logo.png') %>" alt="" title="">
+                </a>
+
+                <div class="header-auth">
+                    <button class="header-auth__btn btn btn-danger">Registration</button>
+                    <button class="header-auth__btn btn btn-info">Login</button>
+                </div>
+
+                <div class="header-mobile">
+                    <button class="header-mobile__burger btn btn-outline-light">
+                        <span></span>
+                    </button>
+                    <div class="header-mobile__content">
+                        <nav class="header-nav">
+                            <a href="#home" class="header-nav__link">Home</a>
+                            <a href="#review" class="header-nav__link">Review</a>
+                            <a href="#bonus" class="header-nav__link">Bonus</a>
+                            <a href="#spins" class="header-nav__link">Spins</a>
+                        </nav>
+
+                        <div class="header-auth">
+                            <button class="header-auth__btn btn btn-danger">Registration</button>
+                            <button class="header-auth__btn btn btn-info">Login</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="header-bottom">
+                <nav class="header-nav">
+                    <a href="#home" class="header-nav__link">Home</a>
+                    <a href="#review" class="header-nav__link">Review</a>
+                    <a href="#bonus" class="header-nav__link">Bonus</a>
+                    <a href="#spins" class="header-nav__link">Spins</a>
+                </nav>
+            </div>
         </div>
     </header>
     <!-- HEADER END -->
 
     <!-- CONTENT -->
     <main class="content">
-        <section class="section">
+        <section class="section section-welcome">
             <div class="container">
-                <div class="registration">
-                    <div class="registration__offer">
-                        <p class="registration__offer-text">Congrats!</p>
-                        <p class="registration__offer-text">You won Welcome Bonus</p>
-                        <p class="registration__offer-title">1500 <span>$ +</span> 150 <span>fs</span></p>
+                <div class="welcome">
+                    <h1 class="welcome__title">Cosmobet Casino</h1>
+
+                    <p class="welcome__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore illum maxime necessitatibus, rem rerum sunt. Accusamus amet aspernatur autem consectetur consequuntur deleniti dicta dolor dolores dolorum earum eius eveniet facilis fugiat harum id illum ipsa iure iusto laborum maiores molestiae, nam nesciunt odio odit optio pariatur praesentium quam qui, quo quod sequi similique sint sit temporibus totam ullam voluptate. Ab delectus excepturi praesentium! Amet debitis illo labore libero. Accusamus consectetur cum, dicta doloremque dolorum ducimus, eaque est, illo ipsam iure magni modi molestias necessitatibus nemo non officia pariatur placeat quas quis quod quos repudiandae tempora voluptas! Doloribus harum possimus sapiente!</p>
+
+                    <div class="welcome-banner">
+                        <p class="welcome-banner__title">Free bonus</p>
+                        <button class="welcome-banner__btn btn btn-lg btn-info">Get bonus</button>
                     </div>
 
-                    <form method="post" action="" class="registration__form">
-                        <p class="registration__title">Registration</p>
-
-                        <div class="form-row">
-                            <div class="col-sm-6">
-                                <label class="form-group">
-                                    <input type="text" class="form-control" placeholder="First name">
-                                </label>
-                            </div>
-                            <div class="col-sm-6">
-                                <label class="form-group">
-                                    <input type="text" class="form-control" placeholder="Last name">
-                                </label>
-                            </div>
-                        </div>
-
-                        <div class="form-row">
-                            <div class="col-12">
-                                <label class="form-group">
-                                    <input type="email" class="form-control" placeholder="Email">
-                                </label>
-                            </div>
-                        </div>
-
-                        <p class="registration__form-separate">or</p>
-
-                        <div class="form-row">
-                            <div class="col-12">
-                                <label class="form-group">
-                                    <input type="tel" class="form-control" placeholder="Phone">
-                                </label>
-                            </div>
-                        </div>
-
-                        <div class="form-row">
-                            <div class="col-sm-6">
-                                <label class="form-group">
-                                    <button type="button" class="form-button-pass"><svg><use xlink:href="img/spritemap.svg#sprite-pass-visible"></use></svg></button>
-                                    <input type="password" class="form-control" placeholder="Password">
-                                </label>
-                            </div>
-                            <div class="col-sm-6">
-                                <button type="submit" class="btn btn-primary w-100">Register & Get Bonus</button>
-                            </div>
-                        </div>
-                    </form>
-
-                    <p class="registration__text">By clicking this button you confirm that you have read and agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy
-                        Policy</a> of the company and confirm that you are of legal age</p>
+                    <p class="welcome__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, consequatur dolore, excepturi in itaque labore, libero maiores molestiae obcaecati officia officiis optio praesentium sed sunt unde veniam voluptatem voluptates voluptatum.</p>
                 </div>
             </div>
         </section>
     </main>
     <!-- CONTENT END -->
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <nav class="footer-nav">
+                <a href="#" class="footer-nav__link">Contacts</a>
+                <a href="#" class="footer-nav__link">Rules</a>
+                <a href="#" class="footer-nav__link">FAQ</a>
+            </nav>
+
+            <div class="footer-payments">
+                <picture class="footer-payments__pic">
+                    <img src="<%= require('./img/visa.svg') %>" alt="" title="">
+                </picture>
+                <picture class="footer-payments__pic">
+                    <img src="<%= require('./img/maestro.svg') %>" alt="" title="">
+                </picture>
+                <picture class="footer-payments__pic">
+                    <img src="<%= require('./img/skrill.svg') %>" alt="" title="">
+                </picture>
+            </div>
+
+            <p class="copyright">Copyright © 2025 cosmobet.com</p>
+        </div>
+    </footer>
+    <!-- FOOTER END -->
 </div>
 <!-- BODY END   -->
 </body>

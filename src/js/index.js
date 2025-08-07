@@ -14,23 +14,12 @@ $(window).on('load', function () {
 });
 
 $(function () {
-    // Password switch
-    const passBtn = document.querySelector('.form-button-pass');
-    if (passBtn) {
-        let inputs = document.querySelectorAll('input[type="password"]');
-        passBtn.addEventListener('click', function () {
-            if (inputs[0].type === 'password') {
-                inputs.forEach(function(input) {
-                    input.type = 'text';
-                });
-                this.innerHTML = '<svg><use xlink:href="img/spritemap.svg#sprite-pass-hidden"></use></svg>';
-            }
-            else {
-                inputs.forEach(function(input) {
-                    input.type = 'password';
-                });
-                this.innerHTML = '<svg><use xlink:href="img/spritemap.svg#sprite-pass-visible"></use></svg>';
-            }
-        });
-    }
+    const burger = document.querySelector('.header-mobile__burger');
+    const menu = document.querySelector('.header-mobile__content');
+
+    burger.addEventListener('click', () => {
+        document.body.classList.toggle('overflow-hidden');
+        burger.classList.toggle('active');
+        menu.classList.toggle('active');
+    });
 });
